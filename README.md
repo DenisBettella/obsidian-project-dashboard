@@ -2,12 +2,15 @@
 
 Una plancia interattiva per gestire progetti, clienti e attività (task) direttamente in **Obsidian** tramite **DataviewJS**, pensata per offrire un'alternativa leggera e personalizzabile ai plugin di project management.
 
+<img width="1406" height="1074" alt="Screenshot 2026-12-14 alle 18 02 45" src="https://github.com/user-attachments/assets/aabac9bc-dc9d-4292-9881-e44d00921ff4" />
+
 ## Funzionalità principali
 
 - **KPI in tempo reale:** Riepilogo di progetti attivi/totali, attività aperte, completate e percentuale globale di avanzamento.
 - **Filtri rapidi e ricerca istantanea:** Filtro per stato (*Tutti*, *Solo attivi*, *In corso*, *Da iniziare*, *In pausa*, *Completati*), menu a tendina per cliente e ricerca full-text su nome progetto, cliente, branch Git e testo/sezioni dei task.
 - **Doppia visualizzazione:** Switch rapido tra vista **Tile** (griglia adattiva) e vista **100%** (schede a larghezza piena), con persistenza della scelta in `localStorage`.
 - **Gestione task inline:** Espansione delle attività rimanenti raggruppate per intestazione (`##`), con spunta diretta della checkbox che aggiorna il file Markdown sottostante.
+
 - **Creazione guidata nuovo progetto:** Modale integrata (`+ Nuovo Progetto`) con generazione automatica dello slug del branch Git e creazione automatica delle sottocartelle cliente nel vault.
 
 ---
